@@ -1,0 +1,22 @@
+{
+  "name": "poss-website",
+  "version": "1.0.0",
+  "description": "POS Machine Showcase Website - Full Stack Application",
+  "scripts": {
+    "install:all": "npm install --prefix client && npm install --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "build:client": "npm run build --prefix client",
+    "start:server": "npm start --prefix server"
+  },
+  "keywords": [
+    "pos",
+    "showcase",
+    "react",
+    "express",
+    "fullstack"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+
