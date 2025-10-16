@@ -195,9 +195,9 @@ const HeroSection = () => {
             initial={{ opacity: 0, x: 30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="hidden lg:block"
+            className="lg:mt-12"
           >
-            <div className="bg-card/60 backdrop-blur-sm border border-primary/20 rounded-xl p-10 shadow-glow-primary max-w-xl ml-auto mt-12">
+            <div className="bg-card/60 backdrop-blur-sm border border-primary/20 rounded-xl p-6 sm:p-8 shadow-glow-primary max-w-xl ml-auto">
               <h3 className="text-2xl font-bold mb-1">Get Started</h3>
               <p className="text-muted-foreground text-sm mb-4">Quick contact form</p>
               <form className="space-y-3" onSubmit={handleQuickFormSubmit}>
